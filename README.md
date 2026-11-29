@@ -1,6 +1,6 @@
 # 🧬 Aegis-AI: Neural Health Interface
 
-An AI-powered, multimodal diagnostic interface with real-time biometric anomaly detection. 
+An AI-powered, multimodal diagnostic interface with real-time biometric anomaly detection.  
 
 Aegis-AI acts as a personal medical command center, merging real-time biometric data with artificial neural networks for predictive healthcare. It features voice-activated interactions, visual symptom detection using advanced LLMs, and a gamified daily wellness protocol system.
 
